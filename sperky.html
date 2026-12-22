@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Šperky – Markéta Mikulová</title>
+<meta name="description" content="Prsteny, náušnice, náhrdelníky, přívěsky, brože a snubní prsteny ze zlata a stříbra. Moje autorská tvorba z Turnova.">
+<meta property="og:title" content="Šperky – Markéta Mikulová">
+<meta property="og:description" content="Prsteny, náušnice, náhrdelníky, přívěsky, brože a snubní prsteny ze zlata a stříbra. Moje autorská tvorba z Turnova.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/15347370-1.webp">
+<meta name="theme-color" content="#b3c2e3">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skok" href="#obsah">Přejít na obsah</a>
+<header class="hlavicka">
+  <a class="logo" href="index.html">Markéta Mikulová</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Hlavní navigace">
+    <a href="sperky.html" aria-current="page">Šperky</a>
+    <a href="index.html#snubni">Snubní prsteny</a>
+    <a href="index.html#kurzy">Kurzy</a>
+    <a href="index.html#o-mne">O mně</a>
+    <a href="index.html#kontakt">Ateliér a kontakt</a>
+  </nav>
+</header>
+<main id="obsah" class="katalog">
+  <div class="sirka">
+    <h1 id="titul">Šperky</h1>
+    <div class="filtry">
+      <div class="stitky" id="typy" role="group" aria-label="Druh šperku"></div>
+      <div class="vybery">
+        <select id="kolekce" aria-label="Kolekce"><option value="">Všechny kolekce</option></select>
+        <select id="kov" aria-label="Kov"><option value="">Zlato i stříbro</option><option value="zlato">Zlato</option><option value="stribro">Stříbro</option></select>
+        <select id="razeni" aria-label="Řazení"><option value="vyber">Doporučené</option><option value="levne">Od nejlevnějších</option><option value="drahe">Od nejdražších</option></select>
+      </div>
+    </div>
+    <p class="pocet" id="pocet" aria-live="polite"></p>
+    <ul class="mrizka" id="mrizka"></ul>
+    <div class="prazdno" id="prazdno" hidden><p>Této kombinaci teď neodpovídá žádný šperk.</p><button class="btn" type="button" id="zrusit">Zrušit filtry</button></div>
+    <noscript><p>Katalog potřebuje JavaScript. Všechny šperky najdete také v <a href="https://www.fler.cz/shop/marketa-mikulova">obchodě na Fleru</a>.</p></noscript>
+  </div>
+</main>
+<dialog id="detail" aria-labelledby="detail-nazev"><button class="zavrit" type="button" aria-label="Zavřít">×</button><div class="detail" id="detail-obsah"></div></dialog>
+<footer>
+  <span>© 2026 Markéta Mikulová, autorské šperky, Turnov</span>
+  <nav aria-label="Odkazy v patičce">
+    <a href="https://www.fler.cz/marketa-mikulova" target="_blank" rel="noopener">Obchod na Fleru</a>
+    <a href="https://www.instagram.com/marketa.sperky/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.fler.cz/uzivatel/obchodni-podminky?uid=70726&amp;f=pdf&amp;inline=1" target="_blank" rel="noopener">Obchodní podmínky (PDF)</a>
+  </nav>
+</footer>
+<script src="js/menu.js"></script>
+<script src="js/data.js"></script>
+<script src="js/katalog.js"></script>
+</body>
+</html>
